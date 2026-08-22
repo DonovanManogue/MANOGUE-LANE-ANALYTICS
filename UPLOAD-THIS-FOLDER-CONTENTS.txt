@@ -1,0 +1,15 @@
+UPLOAD THE CONTENTS OF THIS FOLDER TO THE ROOT OF YOUR GITHUB REPOSITORY.
+
+After upload, GitHub MUST visibly show at the repository root:
+
+worker.js
+wrangler.jsonc
+public/
+README.md
+PRODUCTION-SETUP.md
+
+Click public/ and confirm it contains index.html.
+
+Do NOT upload only the files inside public/.
+Do NOT upload the ZIP file itself.
+Do NOT move index.html back to the repository root.

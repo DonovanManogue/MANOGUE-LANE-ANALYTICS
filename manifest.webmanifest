@@ -1,0 +1,20 @@
+{
+  "name": "Manogue & Lane Analytics",
+  "short_name": "M&L Analytics",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#00142c",
+  "theme_color": "#00142c",
+  "icons": [
+    {
+      "src": "/favicon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/favicon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
